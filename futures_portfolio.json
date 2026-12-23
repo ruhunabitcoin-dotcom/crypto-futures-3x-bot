@@ -25,64 +25,64 @@
     }
   ],
   "last_checked_candle": {
-    "BTCUSDT": 1797984000000,
-    "ETHUSDT": 1797984000000,
-    "SOLUSDT": 1797984000000,
-    "BNBUSDT": 1797984000000,
-    "XRPUSDT": 1797984000000,
-    "ADAUSDT": 1797984000000,
-    "AVAXUSDT": 1797984000000,
-    "LINKUSDT": 1797984000000
+    "BTCUSDT": 1797998400000,
+    "ETHUSDT": 1797998400000,
+    "SOLUSDT": 1797998400000,
+    "BNBUSDT": 1797998400000,
+    "XRPUSDT": 1797998400000,
+    "ADAUSDT": 1797998400000,
+    "AVAXUSDT": 1797998400000,
+    "LINKUSDT": 1797998400000
   },
   "scanner": {
     "BTCUSDT": {
-      "price": 47230.02,
+      "price": 47357.27,
       "trend": "BEARISH",
       "ema_state": "EMA20 < EMA50",
-      "adx": 17.5
+      "adx": 19.7
     },
     "ETHUSDT": {
-      "price": 1524.24,
+      "price": 1526.51,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
       "adx": 23.1
     },
     "SOLUSDT": {
-      "price": 58.66,
+      "price": 59.19,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 22.4
+      "adx": 22.8
     },
     "BNBUSDT": {
-      "price": 451.5,
+      "price": 451.3,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 18.4
+      "adx": 19.6
     },
     "XRPUSDT": {
-      "price": 0.7668,
+      "price": 0.7732,
       "trend": "BEARISH",
       "ema_state": "EMA20 < EMA50",
-      "adx": 25.6
+      "adx": 25.7
     },
     "ADAUSDT": {
-      "price": 0.1268,
+      "price": 0.1272,
       "trend": "BEARISH",
       "ema_state": "EMA20 < EMA50",
-      "adx": 28.8
+      "adx": 30.9
     },
     "AVAXUSDT": {
-      "price": 5.694,
+      "price": 5.706,
       "trend": "BEARISH",
       "ema_state": "EMA20 < EMA50",
-      "adx": 27.6
+      "adx": 27.8
     },
     "LINKUSDT": {
-      "price": 7.694,
+      "price": 7.719,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 24.0
+      "adx": 24.2
     }
   },
-  "last_updated": "2026-12-23 04:54 UTC"
+  "last_updated": "2026-12-23 08:10 UTC"
 }

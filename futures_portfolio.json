@@ -25,64 +25,64 @@
     }
   ],
   "last_checked_candle": {
-    "BTCUSDT": 1798099200000,
-    "ETHUSDT": 1798099200000,
-    "SOLUSDT": 1798099200000,
-    "BNBUSDT": 1798099200000,
-    "XRPUSDT": 1798099200000,
-    "ADAUSDT": 1798099200000,
-    "AVAXUSDT": 1798099200000,
-    "LINKUSDT": 1798099200000
+    "BTCUSDT": 1798113600000,
+    "ETHUSDT": 1798113600000,
+    "SOLUSDT": 1798113600000,
+    "BNBUSDT": 1798113600000,
+    "XRPUSDT": 1798113600000,
+    "ADAUSDT": 1798113600000,
+    "AVAXUSDT": 1798113600000,
+    "LINKUSDT": 1798113600000
   },
   "scanner": {
     "BTCUSDT": {
-      "price": 48520.0,
+      "price": 49838.23,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 26.0
+      "adx": 28.1
     },
     "ETHUSDT": {
-      "price": 1568.76,
+      "price": 1582.6,
       "trend": "BULLISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 20.8
+      "adx": 22.1
     },
     "SOLUSDT": {
-      "price": 60.67,
+      "price": 61.65,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 23.6
+      "adx": 25.2
     },
     "BNBUSDT": {
-      "price": 463.9,
+      "price": 469.2,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 24.3
+      "adx": 26.2
     },
     "XRPUSDT": {
-      "price": 0.788,
+      "price": 0.8152,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 25.5
+      "adx": 27.4
     },
     "ADAUSDT": {
-      "price": 0.1308,
+      "price": 0.1332,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 38.9
+      "adx": 40.3
     },
     "AVAXUSDT": {
-      "price": 5.959,
+      "price": 6.057,
       "trend": "BEARISH",
       "ema_state": "EMA20 < EMA50",
-      "adx": 28.8
+      "adx": 30.2
     },
     "LINKUSDT": {
-      "price": 7.912,
-      "trend": "BEARISH",
+      "price": 8.018,
+      "trend": "BULLISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 23.2
+      "adx": 24.6
     }
   },
-  "last_updated": "2026-12-24 12:57 UTC"
+  "last_updated": "2026-12-24 16:49 UTC"
 }

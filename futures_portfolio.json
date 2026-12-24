@@ -25,64 +25,64 @@
     }
   ],
   "last_checked_candle": {
-    "BTCUSDT": 1798113600000,
-    "ETHUSDT": 1798113600000,
-    "SOLUSDT": 1798113600000,
-    "BNBUSDT": 1798113600000,
-    "XRPUSDT": 1798113600000,
-    "ADAUSDT": 1798113600000,
-    "AVAXUSDT": 1798113600000,
-    "LINKUSDT": 1798113600000
+    "BTCUSDT": 1798128000000,
+    "ETHUSDT": 1798128000000,
+    "SOLUSDT": 1798128000000,
+    "BNBUSDT": 1798128000000,
+    "XRPUSDT": 1798128000000,
+    "ADAUSDT": 1798128000000,
+    "AVAXUSDT": 1798128000000,
+    "LINKUSDT": 1798128000000
   },
   "scanner": {
     "BTCUSDT": {
-      "price": 49838.23,
+      "price": 48414.31,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 28.1
+      "adx": 30.1
     },
     "ETHUSDT": {
-      "price": 1582.6,
-      "trend": "BULLISH",
+      "price": 1543.08,
+      "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 22.1
+      "adx": 22.3
     },
     "SOLUSDT": {
-      "price": 61.65,
+      "price": 60.1,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 25.2
+      "adx": 26.1
     },
     "BNBUSDT": {
-      "price": 469.2,
+      "price": 458.0,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 26.2
+      "adx": 27.0
     },
     "XRPUSDT": {
-      "price": 0.8152,
+      "price": 0.797,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 27.4
+      "adx": 29.2
     },
     "ADAUSDT": {
-      "price": 0.1332,
+      "price": 0.1282,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 40.3
+      "adx": 40.8
     },
     "AVAXUSDT": {
-      "price": 6.057,
+      "price": 5.897,
       "trend": "BEARISH",
-      "ema_state": "EMA20 < EMA50",
-      "adx": 30.2
+      "ema_state": "EMA20 > EMA50",
+      "adx": 30.9
     },
     "LINKUSDT": {
-      "price": 8.018,
-      "trend": "BULLISH",
+      "price": 7.799,
+      "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 24.6
+      "adx": 25.1
     }
   },
-  "last_updated": "2026-12-24 16:49 UTC"
+  "last_updated": "2026-12-24 20:43 UTC"
 }

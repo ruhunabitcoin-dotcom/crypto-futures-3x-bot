@@ -25,64 +25,64 @@
     }
   ],
   "last_checked_candle": {
-    "BTCUSDT": 1798142400000,
-    "ETHUSDT": 1798142400000,
-    "SOLUSDT": 1798142400000,
-    "BNBUSDT": 1798142400000,
-    "XRPUSDT": 1798142400000,
-    "ADAUSDT": 1798142400000,
-    "AVAXUSDT": 1798142400000,
-    "LINKUSDT": 1798142400000
+    "BTCUSDT": 1798156800000,
+    "ETHUSDT": 1798156800000,
+    "SOLUSDT": 1798156800000,
+    "BNBUSDT": 1798156800000,
+    "XRPUSDT": 1798156800000,
+    "ADAUSDT": 1798156800000,
+    "AVAXUSDT": 1798156800000,
+    "LINKUSDT": 1798156800000
   },
   "scanner": {
     "BTCUSDT": {
-      "price": 49341.94,
+      "price": 49376.06,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 31.8
+      "adx": 33.5
     },
     "ETHUSDT": {
-      "price": 1560.37,
+      "price": 1564.76,
       "trend": "BULLISH",
       "ema_state": "EMA20 > EMA50",
       "adx": 22.1
     },
     "SOLUSDT": {
-      "price": 61.27,
-      "trend": "BEARISH",
-      "ema_state": "EMA20 > EMA50",
-      "adx": 26.8
-    },
-    "BNBUSDT": {
-      "price": 463.6,
+      "price": 61.38,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
       "adx": 27.6
     },
-    "XRPUSDT": {
-      "price": 0.8109,
+    "BNBUSDT": {
+      "price": 465.2,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 30.7
+      "adx": 28.1
+    },
+    "XRPUSDT": {
+      "price": 0.8107,
+      "trend": "BEARISH",
+      "ema_state": "EMA20 > EMA50",
+      "adx": 32.1
     },
     "ADAUSDT": {
-      "price": 0.1305,
+      "price": 0.1314,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 41.2
+      "adx": 41.7
     },
     "AVAXUSDT": {
-      "price": 5.942,
+      "price": 5.953,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 31.4
+      "adx": 31.9
     },
     "LINKUSDT": {
-      "price": 7.931,
+      "price": 7.91,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 25.4
+      "adx": 25.7
     }
   },
-  "last_updated": "2026-12-25 00:59 UTC"
+  "last_updated": "2026-12-25 04:57 UTC"
 }

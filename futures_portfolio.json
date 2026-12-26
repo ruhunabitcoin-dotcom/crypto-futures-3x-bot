@@ -25,64 +25,64 @@
     }
   ],
   "last_checked_candle": {
-    "BTCUSDT": 1798257600000,
-    "ETHUSDT": 1798257600000,
-    "SOLUSDT": 1798257600000,
-    "BNBUSDT": 1798257600000,
-    "XRPUSDT": 1798257600000,
-    "ADAUSDT": 1798257600000,
-    "AVAXUSDT": 1798257600000,
-    "LINKUSDT": 1798257600000
+    "BTCUSDT": 1798272000000,
+    "ETHUSDT": 1798272000000,
+    "SOLUSDT": 1798272000000,
+    "BNBUSDT": 1798272000000,
+    "XRPUSDT": 1798272000000,
+    "ADAUSDT": 1798272000000,
+    "AVAXUSDT": 1798272000000,
+    "LINKUSDT": 1798272000000
   },
   "scanner": {
     "BTCUSDT": {
-      "price": 49125.1,
+      "price": 49256.12,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 40.7
+      "adx": 41.0
     },
     "ETHUSDT": {
-      "price": 1567.2,
+      "price": 1573.21,
       "trend": "BULLISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 26.6
+      "adx": 27.0
     },
     "SOLUSDT": {
-      "price": 59.96,
+      "price": 59.95,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 28.1
+      "adx": 27.5
     },
     "BNBUSDT": {
-      "price": 464.5,
+      "price": 466.1,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 31.3
+      "adx": 31.1
     },
     "XRPUSDT": {
-      "price": 0.8053,
+      "price": 0.8033,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 35.8
+      "adx": 35.1
     },
     "ADAUSDT": {
-      "price": 0.1279,
+      "price": 0.1269,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 39.7
+      "adx": 38.5
     },
     "AVAXUSDT": {
-      "price": 5.755,
+      "price": 5.721,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 29.3
+      "adx": 27.2
     },
     "LINKUSDT": {
-      "price": 7.809,
+      "price": 7.806,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 25.0
+      "adx": 24.8
     }
   },
-  "last_updated": "2026-12-26 08:45 UTC"
+  "last_updated": "2026-12-26 12:48 UTC"
 }

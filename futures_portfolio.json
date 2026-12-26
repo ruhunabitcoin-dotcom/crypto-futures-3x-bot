@@ -5,16 +5,16 @@
     "AVAXUSDT": {
       "side": "SHORT",
       "entry_price": 5.706,
-      "live_price": 5.706,
+      "live_price": 5.737,
       "sl": 5.9198,
       "tp": 5.1715,
       "liq": 7.4178,
       "margin": 23.51,
       "notional": 70.54,
       "qty": 12.361987381703468,
-      "unrealized_pnl": 0.0,
+      "unrealized_pnl": -0.38,
       "opened_ts": 1798303134199,
-      "last_check_ts": 1798303134199,
+      "last_check_ts": 1798306199999,
       "opened_at": "2026-12-26 16:38 UTC"
     }
   },
@@ -52,31 +52,31 @@
   },
   "scanner": {
     "BTCUSDT": {
-      "price": 49338.89,
+      "price": 49410.79,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
       "adx": 41.2
     },
     "ETHUSDT": {
-      "price": 1575.37,
+      "price": 1579.26,
       "trend": "BULLISH",
       "ema_state": "EMA20 > EMA50",
       "adx": 27.4
     },
     "SOLUSDT": {
-      "price": 60.09,
+      "price": 60.13,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
       "adx": 26.9
     },
     "BNBUSDT": {
-      "price": 466.2,
+      "price": 466.3,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
       "adx": 31.0
     },
     "XRPUSDT": {
-      "price": 0.8042,
+      "price": 0.8038,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
       "adx": 34.6
@@ -88,17 +88,17 @@
       "adx": 37.5
     },
     "AVAXUSDT": {
-      "price": 5.706,
+      "price": 5.737,
       "trend": "BEARISH",
       "ema_state": "EMA20 < EMA50",
       "adx": 25.3
     },
     "LINKUSDT": {
-      "price": 7.806,
+      "price": 7.81,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
       "adx": 24.5
     }
   },
-  "last_updated": "2026-12-26 16:38 UTC"
+  "last_updated": "2026-12-26 17:34 UTC"
 }

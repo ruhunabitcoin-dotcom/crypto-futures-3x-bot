@@ -5,47 +5,62 @@
     "AVAXUSDT": {
       "side": "SHORT",
       "entry_price": 5.706,
-      "live_price": 5.636,
+      "live_price": 5.633,
       "sl": 5.9198,
       "tp": 5.1715,
       "liq": 7.4178,
       "margin": 23.51,
       "notional": 70.54,
       "qty": 12.361987381703468,
-      "unrealized_pnl": 0.87,
+      "unrealized_pnl": 0.9,
       "opened_ts": 1798303134199,
-      "last_check_ts": 1798500599999,
+      "last_check_ts": 1798508699999,
       "opened_at": "2026-12-26 16:38 UTC"
     },
     "ADAUSDT": {
       "side": "SHORT",
       "entry_price": 0.1259,
-      "live_price": 0.1237,
+      "live_price": 0.1238,
       "sl": 0.1313,
       "tp": 0.1124,
       "liq": 0.1637,
       "margin": 21.94,
       "notional": 65.83,
       "qty": 522.868873826312,
-      "unrealized_pnl": 1.15,
+      "unrealized_pnl": 1.1,
       "opened_ts": 1798389537525,
-      "last_check_ts": 1798500599999,
+      "last_check_ts": 1798508699999,
       "opened_at": "2026-12-27 16:38 UTC"
     },
     "LINKUSDT": {
       "side": "SHORT",
       "entry_price": 7.467,
-      "live_price": 7.579,
+      "live_price": 7.577,
       "sl": 7.7455,
       "tp": 6.7709,
       "liq": 9.7071,
       "margin": 23.51,
       "notional": 70.54,
       "qty": 9.446564885496183,
-      "unrealized_pnl": -1.06,
+      "unrealized_pnl": -1.04,
       "opened_ts": 1798476848808,
-      "last_check_ts": 1798500599999,
+      "last_check_ts": 1798508699999,
       "opened_at": "2026-12-28 16:53 UTC"
+    },
+    "XRPUSDT": {
+      "side": "SHORT",
+      "entry_price": 0.7709,
+      "live_price": 0.7709,
+      "sl": 0.7968,
+      "tp": 0.7062,
+      "liq": 1.0022,
+      "margin": 23.51,
+      "notional": 70.54,
+      "qty": 91.50019457776624,
+      "unrealized_pnl": 0.0,
+      "opened_ts": 1798508955937,
+      "last_check_ts": 1798508955937,
+      "opened_at": "2026-12-29 01:49 UTC"
     }
   },
   "closed_trades": [
@@ -71,64 +86,64 @@
     }
   ],
   "last_checked_candle": {
-    "BTCUSDT": 1798473600000,
-    "ETHUSDT": 1798473600000,
-    "SOLUSDT": 1798473600000,
-    "BNBUSDT": 1798473600000,
-    "XRPUSDT": 1798473600000,
-    "ADAUSDT": 1798473600000,
-    "AVAXUSDT": 1798473600000,
-    "LINKUSDT": 1798473600000
+    "BTCUSDT": 1798488000000,
+    "ETHUSDT": 1798488000000,
+    "SOLUSDT": 1798488000000,
+    "BNBUSDT": 1798488000000,
+    "XRPUSDT": 1798488000000,
+    "ADAUSDT": 1798488000000,
+    "AVAXUSDT": 1798488000000,
+    "LINKUSDT": 1798488000000
   },
   "scanner": {
     "BTCUSDT": {
-      "price": 49060.12,
+      "price": 49059.12,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 28.9
+      "adx": 27.6
     },
     "ETHUSDT": {
-      "price": 1575.77,
-      "trend": "BEARISH",
+      "price": 1576.43,
+      "trend": "BULLISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 22.1
+      "adx": 21.2
     },
     "SOLUSDT": {
-      "price": 60.08,
+      "price": 60.02,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 18.7
+      "adx": 17.7
     },
     "BNBUSDT": {
-      "price": 463.1,
+      "price": 462.0,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 24.1
+      "adx": 22.6
     },
     "XRPUSDT": {
-      "price": 0.7725,
+      "price": 0.7709,
       "trend": "BEARISH",
-      "ema_state": "EMA20 > EMA50",
-      "adx": 29.1
+      "ema_state": "EMA20 < EMA50",
+      "adx": 28.7
     },
     "ADAUSDT": {
-      "price": 0.1237,
+      "price": 0.1238,
       "trend": "BEARISH",
       "ema_state": "EMA20 < EMA50",
-      "adx": 24.6
+      "adx": 23.8
     },
     "AVAXUSDT": {
-      "price": 5.636,
+      "price": 5.633,
       "trend": "BEARISH",
       "ema_state": "EMA20 < EMA50",
-      "adx": 19.9
+      "adx": 19.4
     },
     "LINKUSDT": {
-      "price": 7.579,
+      "price": 7.577,
       "trend": "BEARISH",
       "ema_state": "EMA20 < EMA50",
-      "adx": 22.9
+      "adx": 22.0
     }
   },
-  "last_updated": "2026-12-28 23:42 UTC"
+  "last_updated": "2026-12-29 01:49 UTC"
 }

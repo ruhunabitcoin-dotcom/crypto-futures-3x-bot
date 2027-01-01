@@ -5,31 +5,31 @@
     "AVAXUSDT": {
       "side": "SHORT",
       "entry_price": 5.706,
-      "live_price": 5.504,
+      "live_price": 5.487,
       "sl": 5.9198,
       "tp": 5.1715,
       "liq": 7.4178,
       "margin": 23.51,
       "notional": 70.54,
       "qty": 12.361987381703468,
-      "unrealized_pnl": 2.5,
+      "unrealized_pnl": 2.71,
       "opened_ts": 1798303134199,
-      "last_check_ts": 1798771499999,
+      "last_check_ts": 1798775099999,
       "opened_at": "2026-12-26 16:38 UTC"
     },
     "XRPUSDT": {
       "side": "SHORT",
       "entry_price": 0.7709,
-      "live_price": 0.741,
+      "live_price": 0.7412,
       "sl": 0.7968,
       "tp": 0.7062,
       "liq": 1.0022,
       "margin": 23.51,
       "notional": 70.54,
       "qty": 91.50019457776624,
-      "unrealized_pnl": 2.74,
+      "unrealized_pnl": 2.72,
       "opened_ts": 1798508955937,
-      "last_check_ts": 1798771499999,
+      "last_check_ts": 1798775099999,
       "opened_at": "2026-12-29 01:49 UTC"
     }
   },
@@ -87,53 +87,53 @@
   },
   "scanner": {
     "BTCUSDT": {
-      "price": 49305.01,
+      "price": 49224.54,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
       "adx": 19.8
     },
     "ETHUSDT": {
-      "price": 1593.38,
+      "price": 1592.95,
       "trend": "BULLISH",
       "ema_state": "EMA20 > EMA50",
       "adx": 18.1
     },
     "SOLUSDT": {
-      "price": 60.05,
+      "price": 60.01,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
       "adx": 14.7
     },
     "BNBUSDT": {
-      "price": 464.3,
+      "price": 465.2,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
       "adx": 15.0
     },
     "XRPUSDT": {
-      "price": 0.741,
+      "price": 0.7412,
       "trend": "BEARISH",
       "ema_state": "EMA20 < EMA50",
       "adx": 25.1
     },
     "ADAUSDT": {
-      "price": 0.1242,
+      "price": 0.1241,
       "trend": "BEARISH",
       "ema_state": "EMA20 < EMA50",
       "adx": 15.2
     },
     "AVAXUSDT": {
-      "price": 5.504,
+      "price": 5.487,
       "trend": "BEARISH",
       "ema_state": "EMA20 < EMA50",
       "adx": 15.1
     },
     "LINKUSDT": {
-      "price": 7.405,
+      "price": 7.387,
       "trend": "BEARISH",
       "ema_state": "EMA20 < EMA50",
       "adx": 14.0
     }
   },
-  "last_updated": "2027-01-01 02:54 UTC"
+  "last_updated": "2027-01-01 03:56 UTC"
 }

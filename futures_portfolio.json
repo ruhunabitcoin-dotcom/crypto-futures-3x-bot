@@ -5,31 +5,31 @@
     "AVAXUSDT": {
       "side": "SHORT",
       "entry_price": 5.706,
-      "live_price": 5.338,
+      "live_price": 5.311,
       "sl": 5.9198,
       "tp": 5.1715,
       "liq": 7.4178,
       "margin": 23.51,
       "notional": 70.54,
       "qty": 12.361987381703468,
-      "unrealized_pnl": 4.55,
+      "unrealized_pnl": 4.88,
       "opened_ts": 1798303134199,
-      "last_check_ts": 1798861499999,
+      "last_check_ts": 1798865099999,
       "opened_at": "2026-12-26 16:38 UTC"
     },
     "XRPUSDT": {
       "side": "SHORT",
       "entry_price": 0.7709,
-      "live_price": 0.7238,
+      "live_price": 0.7214,
       "sl": 0.7968,
       "tp": 0.7062,
       "liq": 1.0022,
       "margin": 23.51,
       "notional": 70.54,
       "qty": 91.50019457776624,
-      "unrealized_pnl": 4.31,
+      "unrealized_pnl": 4.53,
       "opened_ts": 1798508955937,
-      "last_check_ts": 1798861499999,
+      "last_check_ts": 1798865099999,
       "opened_at": "2026-12-29 01:49 UTC"
     }
   },
@@ -76,64 +76,64 @@
     }
   ],
   "last_checked_candle": {
-    "BTCUSDT": 1798833600000,
-    "ETHUSDT": 1798833600000,
-    "SOLUSDT": 1798833600000,
-    "BNBUSDT": 1798833600000,
-    "XRPUSDT": 1798833600000,
-    "ADAUSDT": 1798833600000,
-    "AVAXUSDT": 1798833600000,
-    "LINKUSDT": 1798833600000
+    "BTCUSDT": 1798848000000,
+    "ETHUSDT": 1798848000000,
+    "SOLUSDT": 1798848000000,
+    "BNBUSDT": 1798848000000,
+    "XRPUSDT": 1798848000000,
+    "ADAUSDT": 1798848000000,
+    "AVAXUSDT": 1798848000000,
+    "LINKUSDT": 1798848000000
   },
   "scanner": {
     "BTCUSDT": {
-      "price": 47330.51,
+      "price": 47052.31,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 16.9
+      "adx": 18.7
     },
     "ETHUSDT": {
-      "price": 1545.01,
+      "price": 1536.55,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 16.3
+      "adx": 16.8
     },
     "SOLUSDT": {
-      "price": 58.16,
+      "price": 57.75,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 17.7
+      "adx": 17.5
     },
     "BNBUSDT": {
-      "price": 449.1,
+      "price": 447.4,
       "trend": "BEARISH",
       "ema_state": "EMA20 > EMA50",
-      "adx": 15.8
+      "adx": 18.3
     },
     "XRPUSDT": {
-      "price": 0.7238,
+      "price": 0.7214,
       "trend": "BEARISH",
       "ema_state": "EMA20 < EMA50",
-      "adx": 24.0
+      "adx": 25.1
     },
     "ADAUSDT": {
-      "price": 0.1212,
+      "price": 0.1202,
       "trend": "BEARISH",
       "ema_state": "EMA20 < EMA50",
-      "adx": 14.8
+      "adx": 15.1
     },
     "AVAXUSDT": {
-      "price": 5.338,
+      "price": 5.311,
       "trend": "BEARISH",
       "ema_state": "EMA20 < EMA50",
-      "adx": 14.2
+      "adx": 15.2
     },
     "LINKUSDT": {
-      "price": 7.168,
+      "price": 7.133,
       "trend": "BEARISH",
       "ema_state": "EMA20 < EMA50",
-      "adx": 12.5
+      "adx": 13.5
     }
   },
-  "last_updated": "2027-01-02 03:48 UTC"
+  "last_updated": "2027-01-02 04:48 UTC"
 }
